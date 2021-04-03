@@ -1,4 +1,4 @@
-Hey guys!
+## Hey guys!
 
 For the past months I've been busy working full-time.
 
@@ -11,3 +11,6 @@ All of this for Simplefolio V1 (Webpack version).
 After updating this project, I will update Simplefolio V2 (Gatsby version).
 
 Stay tuned.
+
+***
+Date: 02/04/2020
